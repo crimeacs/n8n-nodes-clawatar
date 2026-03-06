@@ -1,0 +1,11 @@
+node_modules/
+src/
+nodes/
+credentials/
+tsconfig.json
+.gitignore
+.eslintrc.*
+.prettierrc*
+.github/
+*.ts
+!dist/**
